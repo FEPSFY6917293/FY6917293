@@ -76,7 +76,7 @@ Why Mars rather than Venus, Mercury, or Jupiter? Mars is considered the most pro
     <h3 id="Propulsion">Propulsion</h3>
 
 <p>
-<div id="Analysis_InText"> One of the greatest challenges associated with a human mission to Mars is propulsion. There is ongoing debate regarding which propulsion system should be used, as different technologies offer varying advantages in terms of speed, efficiency, mission flexibility and technical complexity.
+<div id="Propulsion_InText"> One of the greatest challenges associated with a human mission to Mars is propulsion. There is ongoing debate regarding which propulsion system should be used, as different technologies offer varying advantages in terms of speed, efficiency, mission flexibility and technical complexity.
 
 
 Some engineers argue that advanced propulsion systems are not required for crewed missions to Mars. Robert Zubrin, founder of the Mars Society and the aerospace engineering company Pioneer Astronautics, has argued that chemical rockets are sufficient because they are a proven technology that has been used in every crewed space mission to date.
@@ -103,7 +103,7 @@ Nuclear Thermal Propulsion has the potential to substantially reduce travel time
   <pre>
     <h3 id="Radiation Protection">Radiation Protection</h3>
     <p>
-<div id="Analysis_InText"> Mars lacks a strong global magnetic field and possesses only a thin atmosphere, making radiation a significant challenge for future human exploration. Galactic cosmic rays and solar particle events can damage electronic systems, affect biological tissue, and increase health risks for astronauts. For robotic missions, radiation can degrade sensors, memory systems, and power components. For human missions, the issue becomes considerably more severe, as prolonged exposure increases the risk of cancer and other long-term health effects.
+<div id="Radiation_InText"> Mars lacks a strong global magnetic field and possesses only a thin atmosphere, making radiation a significant challenge for future human exploration. Galactic cosmic rays and solar particle events can damage electronic systems, affect biological tissue, and increase health risks for astronauts. For robotic missions, radiation can degrade sensors, memory systems, and power components. For human missions, the issue becomes considerably more severe, as prolonged exposure increases the risk of cancer and other long-term health effects.
 
 Earth is naturally protected by its magnetic field and atmosphere, which block or deflect most harmful charged particles. However, once a spacecraft leaves low Earth orbit, astronauts are exposed to a much harsher radiation environment. This environment consists primarily of galactic cosmic rays, solar energetic particles, and secondary radiation produced when high-energy particles interact with the spacecraft itself.
 
@@ -117,7 +117,7 @@ Despite these potential solutions, significant engineering challenges remain. Ad
   <pre>
     <h3 id="Life Support Systems">Life Support Systems</h3>
     <p>
-<div id="Analysis_InText">A human mission to Mars will require highly reliable life support systems. Although oxygen is present in the Martian atmosphere, it exists only in trace amounts and is insufficient to support human life. In contrast, approximately 95% of Mars' atmosphere consists of carbon dioxide. Transporting all required oxygen from Earth would significantly increase mission mass and cost, making long-term human exploration difficult to sustain.
+<div id="LifeSupport_InText">A human mission to Mars will require highly reliable life support systems. Although oxygen is present in the Martian atmosphere, it exists only in trace amounts and is insufficient to support human life. In contrast, approximately 95% of Mars' atmosphere consists of carbon dioxide. Transporting all required oxygen from Earth would significantly increase mission mass and cost, making long-term human exploration difficult to sustain.
 
 To address this challenge, NASA developed the Mars Oxygen In-Situ Resource Utilization Experiment (MOXIE). The purpose of MOXIE is to demonstrate the feasibility of producing oxygen directly from the carbon-dioxide-rich Martian atmosphere. The system collects carbon dioxide and uses an electrochemical process to separate oxygen from carbon monoxide. The oxygen produced can potentially support astronaut life support systems and provide an oxidiser for rocket propellant required for return missions.
 
@@ -270,9 +270,15 @@ th {
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
+    const PropulsionCount = displayWordCount("Propulsion_InText");
+const RadiationCount = displayWordCount("Radiation_InText");
+const LifeSupportCount = displayWordCount("LifeSupport_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount =
+    IntroductionCount +
+    PropulsionCount +
+    RadiationCount +
+    LifeSupportCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
