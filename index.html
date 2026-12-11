@@ -278,8 +278,11 @@ const LifeSupportCount = displayWordCount("LifeSupport_InText");
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
 
+  // Run the function for specific sections and display total count when the page loads
+  window.onload = displayTotalWordCount;
+</script>
 
-   <p class="ex1">
+     <p class="ex1">
   <pre>
     <h3 id="References">References</h3>
     <p>
@@ -288,7 +291,4 @@ const LifeSupportCount = displayWordCount("LifeSupport_InText");
 <a href="https://sentinelmission.org/blog/how-does-radiation-affect-mars-missions/">(Tinelmis 2026)</a>
 <a href="https://www.nasa.gov/space-technology-mission-directorate/tdm/mars-oxygen-in-situ-resource-utilization-experiment-moxie/">(NASA 2024)</a>
     </p>
-  // Run the function for specific sections and display total count when the page loads
-  window.onload = displayTotalWordCount;
-</script>
 
